@@ -142,7 +142,7 @@ An array (possibly empty) of refusal entries:
 | Standard | Relationship |
 |---|---|
 | **HuggingFace Model Cards** | Companion. Model card describes a model; Agent Card describes a system built on one or more models. |
-| **MCP Tool Cards** ([mcp-tool-card-spec](https://github.com/mizcausevic-dev/mcp-tool-card-spec)) | Companion. Agent Cards reference Tool Cards via `mcp_tool_card_uri`. |
+| **MCP Tool Cards** ([mcp-tool-card-spec](https://toolcards.kineticgain.com/)) | Companion. Agent Cards reference Tool Cards via `mcp_tool_card_uri`. |
 | **Prompt Provenance** ([prompt-provenance-spec](https://github.com/mizcausevic-dev/prompt-provenance-spec)) | Companion. Agent Cards reference Prompt Provenance records via `capabilities.prompts_used`. |
 | **AEO Protocol** ([aeo-protocol-spec](https://github.com/mizcausevic-dev/aeo-protocol-spec)) | An organization's AEO declaration MAY reference Agent Card URIs under `aeo:operates`. |
 
