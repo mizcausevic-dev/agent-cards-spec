@@ -34,7 +34,7 @@ READMEs are unstructured. An Agent Card is parseable: a CI pipeline can validate
 2. Author an Agent Card document conforming to [`agent-card.schema.json`](agent-card.schema.json). Start from [examples](examples/).
 3. Validate with any JSON Schema 2020-12 validator.
 4. Publish at `https://<your-product>/.well-known/agents/<agent-id>.json` (preferred) or alongside the agent's source.
-5. Reference Tool Cards ([mcp-tool-card-spec](https://github.com/mizcausevic-dev/mcp-tool-card-spec)) and Prompt Provenance records ([prompt-provenance-spec](https://github.com/mizcausevic-dev/prompt-provenance-spec)) where applicable.
+5. Reference Tool Cards ([mcp-tool-card-spec](https://toolcards.kineticgain.com/)) and Prompt Provenance records ([prompt-provenance-spec](https://github.com/mizcausevic-dev/prompt-provenance-spec)) where applicable.
 
 ## Files in this repo
 
@@ -52,7 +52,7 @@ MIT-licensed. The specification text, JSON Schema, and example documents in this
 
 ## Kinetic Gain Protocol Suite
 
-A family of nine open specifications for the answer-engine and agent era. Each spec is a self-contained JSON document format with its own JSON Schema and reference examples; together they compose into an end-to-end account of entity, agent, prompt, tool, citation, EdTech disclosure, and incident reporting. Single landing: [`kinetic-gain-protocol-suite`](https://github.com/mizcausevic-dev/kinetic-gain-protocol-suite).
+A family of nine open specifications for the answer-engine and agent era. Each spec is a self-contained JSON document format with its own JSON Schema and reference examples; together they compose into an end-to-end account of entity, agent, prompt, tool, citation, EdTech disclosure, and incident reporting. Single landing: [`kinetic-gain-protocol-suite`](https://suite.kineticgain.com/).
 
 | Spec | What it does |
 |---|---|
@@ -60,12 +60,12 @@ A family of nine open specifications for the answer-engine and agent era. Each s
 | [Prompt Provenance](https://github.com/mizcausevic-dev/prompt-provenance-spec) | Versioned, lineaged, reviewable LLM prompt records |
 | **[Agent Cards](https://github.com/mizcausevic-dev/agent-cards-spec)** (this) | Declarative agent capability and refusal disclosure |
 | [AI Evidence Format](https://github.com/mizcausevic-dev/ai-evidence-format-spec) | Structured citations that travel with LLM-generated claims |
-| [MCP Tool Cards](https://github.com/mizcausevic-dev/mcp-tool-card-spec) | Per-tool disclosure layered on Model Context Protocol servers |
-| [AI Tutor Cards](https://github.com/mizcausevic-dev/ai-tutor-card-spec) | EdTech-specialized agent disclosure (vendor-side) |
-| [Student AI Disclosure](https://github.com/mizcausevic-dev/student-ai-disclosure-spec) | Student-side disclosure attached to submitted work |
-| [Classroom AI AUP](https://github.com/mizcausevic-dev/classroom-ai-aup-spec) | District / school / course AI policy (third leg of the EdTech trio) |
+| [MCP Tool Cards](https://toolcards.kineticgain.com/) | Per-tool disclosure layered on Model Context Protocol servers |
+| AI Tutor Cards | EdTech-specialized agent disclosure (vendor-side) |
+| Student AI Disclosure | Student-side disclosure attached to submitted work |
+| Classroom AI AUP | District / school / course AI policy (third leg of the EdTech trio) |
 | [AI Incident Card](https://github.com/mizcausevic-dev/ai-incident-card-spec) | Post-incident disclosure for AI agents — references this spec via `affected.agent_card_uris[]` |
-| [Clinical AI Disclosure](https://github.com/mizcausevic-dev/clinical-ai-disclosure-spec) | **HealthTech vertical** — vendor disclosure for healthcare AI (HIPAA / FDA / SaMD). References this spec via `agent_card_uri`. |
+| Clinical AI Disclosure | **HealthTech vertical** — vendor disclosure for healthcare AI (HIPAA / FDA / SaMD). References this spec via `agent_card_uri`. |
 
 ### Related testing artifact
 
