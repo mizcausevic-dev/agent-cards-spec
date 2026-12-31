@@ -3,7 +3,7 @@
 **Status:** Draft
 **Version:** 0.1.0
 **Editor:** Miz Causevic
-**License:** AGPL-3.0 (this document, schema, and examples). Implementations are unrestricted.
+**License:** MIT (this document, schema, and examples). Implementations are unrestricted.
 
 RFC 2119 keywords (**MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, **MAY**) apply throughout.
 
